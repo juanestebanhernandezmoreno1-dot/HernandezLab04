@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=ClashRoyaleException
+comment0.text=\r\n\ Clase\ que\ maneja\ las\ excepciones\r\n\r\n\ @author\ Juan\ Hern\u00E1ndez\r\n\ @version\ 10/24/2025\r\n
+comment1.params=message
+comment1.target=ClashRoyaleException(java.lang.String)
+numComments=2

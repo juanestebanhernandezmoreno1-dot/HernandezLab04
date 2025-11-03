@@ -1,0 +1,26 @@
+#BlueJ class context
+comment0.target=Deck
+comment1.params=name\ type
+comment1.target=Deck(java.lang.String,\ java.lang.String)
+comment1.text=\r\n\ Constructs\ a\ new\ deck\r\n\ @param\ name\r\n\ @param\ type\r\n
+comment2.params=c
+comment2.target=void\ addCard(Card)
+comment2.text=\r\n\ Add\ a\ new\ Card\r\n\ @param\ c\r\n
+comment3.params=
+comment3.target=int\ elixir()
+comment3.text=\r\n\ Calcula\ el\ elixir\ promedio\ del\ mazo\r\n
+comment4.params=
+comment4.target=int\ knownElixir()
+comment4.text=\r\n\ Calculate\ the\ average\ elixir\ of\ the\ cards\ in\ the\ deck\ considering\ only\ the\ cards\ with\ valid\ values\r\n\ @return\r\n\ @throws\ ClashRoyaleException\ IMPOSSIBLE,\ If\ there\ are\ no\ valid\ values\r\n
+comment5.params=unknown\ error
+comment5.target=int\ estimateElixir(java.lang.String,\ java.lang.String)
+comment5.text=\r\n\ Calcular\ el\ elixir\ promedio\ de\ la\ baraja\ o\ Deck\r\n\ \r\n\ @param\ unknown\ Strategy\ for\ unknown\ values\:\ "MIN",\ "MAX",\ or\ "AVG"\r\n\ @return\ El\ valor\ promedio\ estimado\ de\ elixir\r\n\ @throws\ ClashRoyaleException\ IMPOSSIBLE,\ si\ no\ hay\ valores\ v\u00E1lidos\ para\ calcular\r\n
+comment6.params=strategy\ min\ max\ avg
+comment6.target=int\ getReplacementValue(java.lang.String,\ int,\ int,\ int)
+comment6.text=\r\n\ M\u00E9todo\ privado\ para\ hallar\ el\ valor\ de\ reemplazo\ \r\n
+comment7.params=
+comment7.target=int\ resistance()
+comment7.text=\r\n\ Calcula\ el\ promedio\ de\ resistencia\ de\ las\ cartas\ en\ la\ baraja\ o\ Deck\r\n\ Solo\ se\ consideran\ cartas\ con\ valores\ de\ resistencia\ v\u00E1lidos\r\n\ @return\ el\ promedio\ de\ resistencia\r\n\ @throws\ ClashRoyaleException\ IMPOSSIBLE,\ si\ hay\ cartas\ con\ valores\ de\ resistencia\ inv\u00E1lidos\r\n
+comment8.params=
+comment8.target=java.lang.String\ data()
+numComments=9

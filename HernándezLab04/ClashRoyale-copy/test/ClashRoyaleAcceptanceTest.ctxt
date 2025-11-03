@@ -1,0 +1,27 @@
+#BlueJ class context
+comment0.target=ClashRoyaleAcceptanceTest
+comment0.text=\r\n\ Prueba\ de\ aceptaci\u00F3n\ para\ la\ funcionalidad\ de\ Listar\r\n\r\n\ @author\ \ Juan\ Esteban\ Hern\u00E1ndez\ Moreno\r\n\ @version\ 02/11/2025\r\n
+comment1.params=
+comment1.target=void\ setUp()
+comment2.params=
+comment2.target=void\ shouldListAllInitialElements()
+comment2.text=\r\n\ ESCENARIO\ 1\:\ Listar\ elementos\ iniciales\ del\ sistema\r\n\ \r\n\ DADO\ que\ el\ sistema\ tiene\ cargados\ elementos\ iniciales\r\n\ CUANDO\ el\ usuario\ solicita\ listar\ todos\ los\ elementos\r\n\ ENTONCES\ el\ sistema\ debe\ mostrar\:\r\n\ \ \ -\ El\ n\u00FAmero\ total\ de\ elementos\ (7)\r\n\ \ \ -\ Las\ 5\ cartas\ iniciales\ con\ su\ informaci\u00F3n\ completa\r\n\ \ \ -\ Los\ 2\ mazos\ iniciales\ con\ su\ informaci\u00F3n\ completa\r\n
+comment3.params=
+comment3.target=void\ shouldShowDetailedCardInformation()
+comment3.text=\r\n\ ESCENARIO\ 2\:\ Verificar\ informaci\u00F3n\ detallada\ de\ cartas\r\n\ \r\n\ DADO\ que\ el\ sistema\ tiene\ cartas\ registradas\r\n\ CUANDO\ el\ usuario\ lista\ los\ elementos\r\n\ ENTONCES\ cada\ carta\ debe\ mostrar\:\r\n\ \ \ -\ Nombre\r\n\ \ \ -\ Tipo\r\n\ \ \ -\ Elixir\r\n\ \ \ -\ Resistencia\ (o\ N/A\ si\ no\ aplica)\r\n
+comment4.params=
+comment4.target=void\ shouldListUpdatedElementsAfterAddingNew()
+comment4.text=\r\n\ ESCENARIO\ 3\:\ Listar\ despu\u00E9s\ de\ agregar\ nuevos\ elementos\r\n\ \r\n\ DADO\ que\ el\ sistema\ tiene\ elementos\ iniciales\r\n\ CUANDO\ el\ usuario\ agrega\ nuevas\ cartas\ y\ mazos\r\n\ Y\ luego\ lista\ todos\ los\ elementos\r\n\ ENTONCES\ el\ sistema\ debe\ mostrar\:\r\n\ \ \ -\ El\ n\u00FAmero\ actualizado\ de\ elementos\r\n\ \ \ -\ Los\ elementos\ iniciales\r\n\ \ \ -\ Los\ nuevos\ elementos\ agregados\r\n
+comment5.params=
+comment5.target=void\ shouldShowProperFormatting()
+comment5.text=\r\n\ ESCENARIO\ 4\:\ Formato\ de\ presentaci\u00F3n\r\n\ \r\n\ DADO\ que\ el\ sistema\ tiene\ elementos\r\n\ CUANDO\ el\ usuario\ lista\ los\ elementos\r\n\ ENTONCES\ el\ sistema\ debe\ mostrar\:\r\n\ \ \ -\ Cada\ elemento\ en\ una\ nueva\ l\u00EDnea\r\n\ \ \ -\ Un\ prefijo\ '>'\ antes\ de\ cada\ elemento\r\n\ \ \ -\ Formato\ legible\ y\ consistente\r\n
+comment6.params=
+comment6.target=void\ shouldHandleElementsWithErrors()
+comment6.text=\r\n\ ESCENARIO\ 5\:\ Manejo\ de\ elementos\ con\ datos\ err\u00F3neos\r\n\ \r\n\ DADO\ que\ se\ agrega\ una\ carta\ con\ datos\ err\u00F3neos\r\n\ CUANDO\ el\ usuario\ lista\ los\ elementos\r\n\ ENTONCES\ el\ sistema\ debe\:\r\n\ \ \ -\ Incluir\ el\ elemento\ en\ el\ listado\r\n\ \ \ -\ Mostrar\ un\ mensaje\ indicando\ datos\ incompletos\ o\ err\u00F3neos\r\n
+comment7.params=
+comment7.target=void\ shouldShowDeckAverages()
+comment7.text=\r\n\ ESCENARIO\ 6\:\ Informaci\u00F3n\ de\ mazos\ con\ promedios\r\n\ \r\n\ DADO\ que\ el\ sistema\ tiene\ mazos\ con\ m\u00FAltiples\ cartas\r\n\ CUANDO\ el\ usuario\ lista\ los\ elementos\r\n\ ENTONCES\ cada\ mazo\ debe\ mostrar\:\r\n\ \ \ -\ Su\ elixir\ promedio\ calculado\r\n\ \ \ -\ Su\ resistencia\ promedio\ calculada\r\n\ \ \ -\ Las\ cartas\ que\ lo\ componen\r\n
+comment8.params=
+comment8.target=void\ completeUserFlow()
+comment8.text=\r\n\ ESCENARIO\ COMPLETO\:\ Flujo\ de\ usuario\ t\u00EDpico\r\n\ \r\n\ Simula\ el\ flujo\ completo\ de\ un\ usuario\:\r\n\ 1.\ Lista\ elementos\ iniciales\r\n\ 2.\ Agrega\ nuevos\ elementos\r\n\ 3.\ Lista\ nuevamente\ para\ verificar\ cambios\r\n
+numComments=9
